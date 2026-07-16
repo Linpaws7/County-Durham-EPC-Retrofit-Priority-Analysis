@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "County Durham EPC Retrofit Priority Screening"
+message: "Please cite this repository if you use the code or published snapshot."
+type: software
+authors:
+  - family-names: Bhagat
+    given-names: Swapnil
+repository-code: "https://github.com/Linpaws7/county-durham-epc-retrofit-priority-analysis"
+date-released: 2026-07-12
+version: "1.0.0"
+license: MIT

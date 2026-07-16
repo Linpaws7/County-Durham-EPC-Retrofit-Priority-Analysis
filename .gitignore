@@ -1,0 +1,20 @@
+# Credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw / regenerated data
+data/raw/*
+!data/raw/README.md
+outputs/live/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/

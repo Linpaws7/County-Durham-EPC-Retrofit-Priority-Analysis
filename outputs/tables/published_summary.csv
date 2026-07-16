@@ -1,0 +1,2 @@
+snapshot,local_authority,local_authority_code,epc_certificate_rows_retrieved,latest_property_records_retained,properties_with_epc_band_efg,postcode_groups_min_20_properties,mean_postcode_priority_score,median_postcode_priority_score,highest_priority_postcode,mean_postcode_current_efficiency,mean_postcode_valid_improvement_gap
+June 2026 archived analytical run,County Durham,E06000047,299445,233972,28921,4429,0.128685,0.096423,DH1 5HG,67.561627,14.890493
